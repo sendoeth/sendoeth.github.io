@@ -45,7 +45,7 @@
     "expected_samples": 10080,
     "full_exits": 0,
     "full_state_pct": 0,
-    "generated_at": "2026-12-10T01:05:01Z",
+    "generated_at": "2026-12-10T02:05:01Z",
     "image_digest": "sha256:8ae343faf4859798a870c65e90e86b4f9f5414b442463b8a23d951c86de9dcb6",
     "image_pinned": true,
     "ledger_lag": {
@@ -58,43 +58,43 @@
     "non_full_samples": [
         {
             "state": "proposing",
-            "timestamp": "2026-12-03T01:06:01Z"
+            "timestamp": "2026-12-03T02:06:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-03T01:07:01Z"
+            "timestamp": "2026-12-03T02:07:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-03T01:08:01Z"
+            "timestamp": "2026-12-03T02:08:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-03T01:09:01Z"
+            "timestamp": "2026-12-03T02:09:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-03T01:10:01Z"
+            "timestamp": "2026-12-03T02:10:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-03T01:11:01Z"
+            "timestamp": "2026-12-03T02:11:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-03T01:12:01Z"
+            "timestamp": "2026-12-03T02:12:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-03T01:13:01Z"
+            "timestamp": "2026-12-03T02:13:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-03T01:14:01Z"
+            "timestamp": "2026-12-03T02:14:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-03T01:15:01Z"
+            "timestamp": "2026-12-03T02:15:01Z"
         }
     ],
     "peers": {
@@ -103,12 +103,12 @@
         "min": 28,
         "p5": 29
     },
-    "period_end": "2026-12-10T01:04:01Z",
+    "period_end": "2026-12-10T02:04:01Z",
     "period_hours": 168,
-    "period_start": "2026-12-03T01:06:01Z",
+    "period_start": "2026-12-03T02:06:01Z",
     "raw_csv_attestation": {
         "path": "/opt/postfiatd/metrics/validator_metrics.csv",
-        "sha256": "867b10afbd1f8f282b0ed6eabbb95d51c7ca9719531f50692d65de962d6d9007",
+        "sha256": "cacc2e9fcc2450517d42ab23252ef69e1e4823bbba81299b889493539d6bf79c",
         "size_bytes": 1094897
     },
     "restart_count": 0,
@@ -116,6 +116,6 @@
     "server_states": {
         "proposing": 10078
     },
-    "total_validations_30d": 855248,
+    "total_validations_30d": 855246,
     "version": "1.0.9"
 }
