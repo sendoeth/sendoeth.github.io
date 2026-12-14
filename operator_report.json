@@ -6,7 +6,7 @@
         "median_peers_gt_15": {
             "pass": true,
             "rule": "median peers > 15",
-            "value": 32
+            "value": 33
         },
         "no_disconnect_burst_lag": {
             "pass": true,
@@ -45,7 +45,7 @@
     "expected_samples": 10080,
     "full_exits": 0,
     "full_state_pct": 0,
-    "generated_at": "2026-12-14T12:05:01Z",
+    "generated_at": "2026-12-14T13:05:01Z",
     "image_digest": "sha256:8ae343faf4859798a870c65e90e86b4f9f5414b442463b8a23d951c86de9dcb6",
     "image_pinned": true,
     "ledger_lag": {
@@ -58,57 +58,57 @@
     "non_full_samples": [
         {
             "state": "proposing",
-            "timestamp": "2026-12-07T12:06:01Z"
+            "timestamp": "2026-12-07T13:06:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-07T12:07:01Z"
+            "timestamp": "2026-12-07T13:07:02Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-07T12:08:01Z"
+            "timestamp": "2026-12-07T13:08:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-07T12:09:01Z"
+            "timestamp": "2026-12-07T13:09:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-07T12:10:01Z"
+            "timestamp": "2026-12-07T13:10:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-07T12:11:01Z"
+            "timestamp": "2026-12-07T13:11:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-07T12:12:01Z"
+            "timestamp": "2026-12-07T13:12:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-07T12:13:01Z"
+            "timestamp": "2026-12-07T13:13:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-07T12:14:01Z"
+            "timestamp": "2026-12-07T13:14:02Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-07T12:15:01Z"
+            "timestamp": "2026-12-07T13:15:01Z"
         }
     ],
     "peers": {
         "max": 35,
-        "median": 32,
+        "median": 33,
         "min": 28,
         "p5": 29
     },
-    "period_end": "2026-12-14T12:04:01Z",
+    "period_end": "2026-12-14T13:04:01Z",
     "period_hours": 168,
-    "period_start": "2026-12-07T12:06:01Z",
+    "period_start": "2026-12-07T13:06:01Z",
     "raw_csv_attestation": {
         "path": "/opt/postfiatd/metrics/validator_metrics.csv",
-        "sha256": "053d9c1190624f61201733be319163214f2e22fcc8e82f4806b1c5e18e61dbbc",
+        "sha256": "8f03b6bf8bde2d5011e7db2f037b2bc80488d72763a913cb9548f0f1107b39ec",
         "size_bytes": 1094992
     },
     "restart_count": 0,
@@ -116,6 +116,6 @@
     "server_states": {
         "proposing": 10079
     },
-    "total_validations_30d": 855223,
+    "total_validations_30d": 855224,
     "version": "1.0.9"
 }
