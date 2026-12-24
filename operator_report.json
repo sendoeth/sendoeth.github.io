@@ -1,7 +1,26 @@
 {
-    "alert_count": 0,
-    "alerts": [],
-    "all_benchmarks_pass": true,
+    "alert_count": 3,
+    "alerts": [
+        {
+            "category": "LOW_PEERS",
+            "message": "peers=8 (floor: 10)",
+            "severity": "WARNING",
+            "timestamp": "2026-12-24T14:17:02Z"
+        },
+        {
+            "category": "FULL_REENTRY",
+            "message": "full state transitions increased: 0 -> 1 (implies exit+reentry)",
+            "severity": "WARNING",
+            "timestamp": "2026-12-24T14:18:02Z"
+        },
+        {
+            "category": "LOW_PEERS",
+            "message": "peers=8 (floor: 10)",
+            "severity": "WARNING",
+            "timestamp": "2026-12-24T14:18:02Z"
+        }
+    ],
+    "all_benchmarks_pass": false,
     "benchmarks": {
         "median_peers_gt_15": {
             "pass": true,
@@ -16,7 +35,7 @@
         "p5_peers_gt_10": {
             "pass": true,
             "rule": "5th percentile peers > 10",
-            "value": 34
+            "value": 33
         },
         "p95_lag_le_4": {
             "pass": true,
@@ -34,18 +53,18 @@
             "value": 0
         },
         "zero_restarts": {
-            "pass": true,
+            "pass": false,
             "rule": "zero unexpected restarts in 7d",
-            "value": 0
+            "value": 1
         }
     },
     "collection_gaps": [],
     "collection_rate_pct": 100,
     "disconnect_burst_events": [],
-    "expected_samples": 10080,
+    "expected_samples": 10074,
     "full_exits": 0,
     "full_state_pct": 0,
-    "generated_at": "2026-12-24T14:05:01Z",
+    "generated_at": "2026-12-24T15:05:01Z",
     "image_digest": "sha256:8ae343faf4859798a870c65e90e86b4f9f5414b442463b8a23d951c86de9dcb6",
     "image_pinned": true,
     "ledger_lag": {
@@ -54,68 +73,69 @@
         "p95": 3,
         "p99": 4
     },
-    "missed_validations_30d": 1,
+    "missed_validations_30d": 41,
     "non_full_samples": [
         {
             "state": "proposing",
-            "timestamp": "2026-12-17T14:06:01Z"
+            "timestamp": "2026-12-17T15:06:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-17T14:07:01Z"
+            "timestamp": "2026-12-17T15:07:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-17T14:08:01Z"
+            "timestamp": "2026-12-17T15:08:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-17T14:09:02Z"
+            "timestamp": "2026-12-17T15:09:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-17T14:10:01Z"
+            "timestamp": "2026-12-17T15:10:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-17T14:11:01Z"
+            "timestamp": "2026-12-17T15:11:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-17T14:12:01Z"
+            "timestamp": "2026-12-17T15:12:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-17T14:13:01Z"
+            "timestamp": "2026-12-17T15:13:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-17T14:14:01Z"
+            "timestamp": "2026-12-17T15:14:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-17T14:15:02Z"
+            "timestamp": "2026-12-17T15:15:01Z"
         }
     ],
     "peers": {
         "max": 35,
         "median": 35,
-        "min": 33,
-        "p5": 34
+        "min": 8,
+        "p5": 33
     },
-    "period_end": "2026-12-24T14:04:01Z",
-    "period_hours": 168,
-    "period_start": "2026-12-17T14:06:01Z",
+    "period_end": "2026-12-24T15:04:01Z",
+    "period_hours": 167.9,
+    "period_start": "2026-12-17T15:06:01Z",
     "raw_csv_attestation": {
         "path": "/opt/postfiatd/metrics/validator_metrics.csv",
-        "sha256": "3c5611a8bee965f361dc45dcb197a32c3149c74220212031ff25401a61dbe881",
-        "size_bytes": 1104419
+        "sha256": "3e020c310c1468ab985d429d4fbc0f7cc3d92dd5188b62179eb89929ee07bfb1",
+        "size_bytes": 1104150
     },
-    "restart_count": 0,
-    "samples": 10078,
+    "restart_count": 1,
+    "samples": 10077,
     "server_states": {
-        "proposing": 10078
+        "connected": 1,
+        "proposing": 10076
     },
-    "total_validations_30d": 855284,
+    "total_validations_30d": 855283,
     "version": "1.0.9"
 }
