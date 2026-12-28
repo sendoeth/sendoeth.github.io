@@ -61,10 +61,10 @@
     "collection_gaps": [],
     "collection_rate_pct": 100,
     "disconnect_burst_events": [],
-    "expected_samples": 10074,
+    "expected_samples": 10080,
     "full_exits": 0,
     "full_state_pct": 0,
-    "generated_at": "2026-12-28T21:05:01Z",
+    "generated_at": "2026-12-28T22:05:01Z",
     "image_digest": "sha256:8ae343faf4859798a870c65e90e86b4f9f5414b442463b8a23d951c86de9dcb6",
     "image_pinned": true,
     "ledger_lag": {
@@ -77,43 +77,43 @@
     "non_full_samples": [
         {
             "state": "proposing",
-            "timestamp": "2026-12-21T21:06:02Z"
+            "timestamp": "2026-12-21T22:05:02Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-21T21:07:01Z"
+            "timestamp": "2026-12-21T22:06:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-21T21:08:01Z"
+            "timestamp": "2026-12-21T22:07:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-21T21:09:01Z"
+            "timestamp": "2026-12-21T22:08:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-21T21:10:01Z"
+            "timestamp": "2026-12-21T22:09:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-21T21:11:01Z"
+            "timestamp": "2026-12-21T22:10:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-21T21:12:02Z"
+            "timestamp": "2026-12-21T22:11:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-21T21:13:01Z"
+            "timestamp": "2026-12-21T22:12:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-21T21:14:01Z"
+            "timestamp": "2026-12-21T22:13:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-21T21:15:01Z"
+            "timestamp": "2026-12-21T22:14:01Z"
         }
     ],
     "peers": {
@@ -122,20 +122,20 @@
         "min": 8,
         "p5": 15
     },
-    "period_end": "2026-12-28T21:04:01Z",
-    "period_hours": 167.9,
-    "period_start": "2026-12-21T21:06:02Z",
+    "period_end": "2026-12-28T22:04:01Z",
+    "period_hours": 168,
+    "period_start": "2026-12-21T22:05:02Z",
     "raw_csv_attestation": {
         "path": "/opt/postfiatd/metrics/validator_metrics.csv",
-        "sha256": "483b5a172221550fde59fde6d4973036b63d53615c4195c083f9a4589489fb16",
-        "size_bytes": 1090692
+        "sha256": "b811b7ff1fa4253d478cc0f7081058301401eaf4a2d9041d553a787e772845c7",
+        "size_bytes": 1090572
     },
     "restart_count": 1,
-    "samples": 10077,
+    "samples": 10078,
     "server_states": {
         "connected": 1,
-        "proposing": 10076
+        "proposing": 10077
     },
-    "total_validations_30d": 855325,
+    "total_validations_30d": 855327,
     "version": "1.0.9"
 }
