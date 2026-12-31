@@ -1,26 +1,7 @@
 {
-    "alert_count": 3,
-    "alerts": [
-        {
-            "category": "LOW_PEERS",
-            "message": "peers=8 (floor: 10)",
-            "severity": "WARNING",
-            "timestamp": "2026-12-24T14:17:02Z"
-        },
-        {
-            "category": "FULL_REENTRY",
-            "message": "full state transitions increased: 0 -> 1 (implies exit+reentry)",
-            "severity": "WARNING",
-            "timestamp": "2026-12-24T14:18:02Z"
-        },
-        {
-            "category": "LOW_PEERS",
-            "message": "peers=8 (floor: 10)",
-            "severity": "WARNING",
-            "timestamp": "2026-12-24T14:18:02Z"
-        }
-    ],
-    "all_benchmarks_pass": false,
+    "alert_count": 0,
+    "alerts": [],
+    "all_benchmarks_pass": true,
     "benchmarks": {
         "median_peers_gt_15": {
             "pass": true,
@@ -35,7 +16,7 @@
         "p5_peers_gt_10": {
             "pass": true,
             "rule": "5th percentile peers > 10",
-            "value": 15
+            "value": 17
         },
         "p95_lag_le_4": {
             "pass": true,
@@ -53,9 +34,9 @@
             "value": 0
         },
         "zero_restarts": {
-            "pass": false,
+            "pass": true,
             "rule": "zero unexpected restarts in 7d",
-            "value": 1
+            "value": 0
         }
     },
     "collection_gaps": [],
@@ -64,7 +45,7 @@
     "expected_samples": 10080,
     "full_exits": 0,
     "full_state_pct": 0,
-    "generated_at": "2026-12-31T14:05:01Z",
+    "generated_at": "2026-12-31T15:05:01Z",
     "image_digest": "sha256:8ae343faf4859798a870c65e90e86b4f9f5414b442463b8a23d951c86de9dcb6",
     "image_pinned": true,
     "ledger_lag": {
@@ -77,65 +58,64 @@
     "non_full_samples": [
         {
             "state": "proposing",
-            "timestamp": "2026-12-24T14:06:01Z"
+            "timestamp": "2026-12-24T15:06:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-24T14:07:01Z"
+            "timestamp": "2026-12-24T15:07:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-24T14:08:01Z"
+            "timestamp": "2026-12-24T15:08:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-24T14:09:02Z"
+            "timestamp": "2026-12-24T15:09:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-24T14:10:01Z"
+            "timestamp": "2026-12-24T15:10:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-24T14:11:01Z"
+            "timestamp": "2026-12-24T15:11:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-24T14:12:01Z"
+            "timestamp": "2026-12-24T15:12:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-24T14:13:01Z"
+            "timestamp": "2026-12-24T15:13:01Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-24T14:14:01Z"
+            "timestamp": "2026-12-24T15:14:02Z"
         },
         {
             "state": "proposing",
-            "timestamp": "2026-12-24T14:15:02Z"
+            "timestamp": "2026-12-24T15:15:01Z"
         }
     ],
     "peers": {
         "max": 35,
         "median": 25,
-        "min": 8,
-        "p5": 15
+        "min": 14,
+        "p5": 17
     },
-    "period_end": "2026-12-31T14:04:01Z",
+    "period_end": "2026-12-31T15:04:01Z",
     "period_hours": 168,
-    "period_start": "2026-12-24T14:06:01Z",
+    "period_start": "2026-12-24T15:06:01Z",
     "raw_csv_attestation": {
         "path": "/opt/postfiatd/metrics/validator_metrics.csv",
-        "sha256": "22bd737b94897826158bb6d7eefee7638dc3fdbc4bcc4810219362613ad536d0",
-        "size_bytes": 1082909
+        "sha256": "fa24f7adae718a09bddbb38c46df6641177fb8a13ac062e7981791794fdd9ece",
+        "size_bytes": 1082789
     },
-    "restart_count": 1,
-    "samples": 10078,
+    "restart_count": 0,
+    "samples": 10079,
     "server_states": {
-        "connected": 1,
-        "proposing": 10077
+        "proposing": 10079
     },
-    "total_validations_30d": 855390,
+    "total_validations_30d": 855389,
     "version": "1.0.9"
 }
